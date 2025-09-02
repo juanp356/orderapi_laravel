@@ -1,0 +1,88 @@
+{
+	"info": {
+		"_postman_id": "5c21bda6-980f-4dba-8b9c-864c2a0f038a",
+		"name": "ORDER API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46170964",
+		"_collection_link": "https://juan-9357997.postman.co/workspace/Juan's-Workspace~35d040b5-de98-4310-8f3f-1e9cd2a39018/collection/46170964-5c21bda6-980f-4dba-8b9c-864c2a0f038a?action=share&source=collection_link&creator=46170964"
+	},
+	"item": [
+		{
+			"name": "Causal",
+			"item": []
+		},
+		{
+			"name": "Observation",
+			"item": []
+		},
+		{
+			"name": "TypeActivity",
+			"item": []
+		},
+		{
+			"name": "Technician",
+			"item": []
+		},
+		{
+			"name": "index",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_BASE\n}}/causal",
+					"host": [
+						"{{URL_BASE\n}}"
+					],
+					"path": [
+						"causal"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "show",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{URL_BASE\n}}/causal/2",
+					"host": [
+						"{{URL_BASE\n}}"
+					],
+					"path": [
+						"causal",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "store",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"description\" : \"CAUSAL API\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{URL_BASE\n}}/causal",
+					"host": [
+						"{{URL_BASE\n}}"
+					],
+					"path": [
+						"causal"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
